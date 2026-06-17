@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milano Academy | شركة أكاديمية ميلانو الذكية</title>
+    <!-- خط القاهرة والـ FontAwesome للأيقونات الرسمية -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- مكتبة التأثيرات والاحتفالات للطلاب -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <!-- 1️⃣ الناف بار الشامل المتجاوب -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo" id="logo-home">MILANO <span>ACADEMY</span></div>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#" class="nav-btn active" data-target="home-section">الرئيسية </a></li>
+                <li><a href="#" class="nav-btn" data-target="english-section">قسم الإنجليزي 🇬🇧</a></li>
+                <li><a href="#" class="nav-btn" data-target="programming-section">قسم البرمجيات 💻</a></li>
+                <li><a href="#" class="nav-btn" data-target="homework-section">قسم الواجبات 📝</a></li>
+                <li><a href="#" class="nav-btn" data-target="challenges-section">التحديات الفورية 🏆</a></li>
+                <li><a href="#" class="nav-btn" data-target="parents-section">أولياء الأمور 👨‍👩‍👦</a></li>
+                <li><a href="#" class="nav-btn" data-target="about-section">من نحن 📍</a></li>
+            </ul>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 🌐 المحتوى الديناميكي للموقع -->
+    <main class="main-container">
+
+        <!-- 🏠 [قسم 1: الصفحة الرئيسية الطويلة جداً - ويب سايت الشركة الفخم] -->
+        <section id="home-section" class="page-section">
+            
+            <!-- 🌌 السكشن 1: الهيرو والترحيب السينمائي مع اللوجو الكبير -->
+            <div class="hero-brand">
+                <div class="hero-logo-container">
+                   <img src="https://images.pexels.com/photos/16927405/pexels-photo-16927405.jpeg" alt="Milano Academy Logo" class="hero-main-logo">
+                </div>
+                <h1>شركة أكاديمية ميلانو للتعليم والتدريب التكنولوجي</h1>
+                <p>نصنع قادة المستقبل في علوم البرمجيات واللغة الإنجليزية وفق أحدث المعايير الدولية.</p>
+                <div style="margin-top: 25px;">
+                    <button class="btn pulse-effect" onclick="document.querySelector('[data-target=\'english-section\']').click()">تصفح كورس الإنجليزي 📘</button>
+                    <button class="btn" style="background:#1e293b; margin-right:10px;" onclick="document.querySelector('[data-target=\'programming-section\']').click()">تصفح كورس البرمجة 💻</button>
+                </div>
+            </div>
+
+            <!-- 🎯 السكشن 2: الرؤية والفلسفة التعليمية للأكاديمية -->
+            <div class="card company-vision-card">
+                <h2><i class="fa-solid fa-eye-low-vision"></i> فلسفة التميز التعليمي في ميلانو</h2>
+                <p class="subtitle">لماذا ندمج التكنولوجيا باللغة؟</p>
+                <p class="vision-text">في أكاديمية ميلانو، نؤمن أن مطور البرمجيات المحترف لا يمكنه غزو الأسواق العالمية بدون لغة إنجليزية طليقة، وأن متحدث الإنجليزية تفتح له البرمجة آفاقاً وظيفية بلا حدود. نحن هنا لا نقدم مجرد دورات، بل نصوغ هوية تقنية ولغوية متكاملة مبنية على الإنتاج الفعلي والمشاريع الحية.</p>
+            </div>
+
+            <!-- 👤 السكشن 3: بروفايل القائد والمدير العام للشركة -->
+            <div class="card founder-profile-card">
+                <div class="founder-grid">
+                    <div class="founder-img-box">
+                      <img src="https://images.pexels.com/photos/16323581/pexels-photo-16323581.jpeg" alt="المهندس عيسى - المدير العام" class="founder-avatar">
+                    </div>
+                    <div class="founder-info-box">
+                        <span class="badge">المؤسس والمدير العام</span>
+                        <h2>المهندس عيسى أحمد</h2>
+                        <p class="founder-bio">محاضر دولي في علوم البرمجيات واللغة الإنجليزية، ومطور أنظمة Full-Stack محترف. طالب في كلية اللغة العربية بجامعة الأزهر العريقة بزقازيق، نجح في دمج علوم البيان العربي الأصيل مع منطق الآلة الحديث لصناعة بيئة تعليمية ذكية وفريدة من نوعها.</p>
+                        <blockquote>🏆 حاصل على شهادة تقدير واعتماد دولي رفيع المستوى من جامعة هامفورد (Hamford) في الجودة التعليمية الرقمية.</blockquote>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 📊 السكشن 4: لوحة المهارات والخبرات الشاملة (Your Skills) -->
+            <div class="card skills-showcase-card">
+                <h2><i class="fa-solid fa-graduation-cap"></i> مصفوفة المهارات والخبرات التقنية واللغوية</h2>
+                <p class="subtitle">الركائز الأساسية التي يتم تدريب الطلاب عليها داخل الأكاديمية</p>
+                <div class="skills-grid">
+                    <div class="skill-column front-end">
+                        <h3><i class="fa-solid fa-code"></i> واجهات المستخدم (Front-End)</h3>
+                        <ul>
+                            <li><i class="fa-solid fa-check"></i> هيكلة المواقع المتقدمة HTML5 & Semantic Web</li>
+                            <li><i class="fa-solid fa-check"></i> التنسيق الحديث وتجاوب الشاشات CSS3 & Flexbox / Grid</li>
+                            <li><i class="fa-solid fa-check"></i> البرمجة الديناميكية والتفاعلية الاحترافية JavaScript (ES6+)</li>
+                            <li><i class="fa-solid fa-check"></i> بناء الأنظمة السريعة وضخمة البيانات React.js & Vite</li>
+                            <li><i class="fa-solid fa-check"></i> تصميم واجهات تجربة المستخدم المعاصرة UI / UX Design</li>
+                        </ul>
+                    </div>
+                    <div class="skill-column back-end">
+                        <h3><i class="fa-solid fa-server"></i> السيرفرات والسحابيات (Back-End)</h3>
+                        <ul>
+                            <li><i class="fa-solid fa-check"></i> بناء خوادم سريعة ومستقرة Node.js & Express</li>
+                            <li><i class="fa-solid fa-check"></i> معالجة البيانات والذكاء الاصطناعي بلغة Python</li>
+                            <li><i class="fa-solid fa-check"></i> قواعد البيانات الحية الموزعة MongoDB Atlas</li>
+                            <li><i class="fa-solid fa-check"></i> الإدارة السحابية والربط الفوري Firebase Realtime DB</li>
+                            <li><i class="fa-solid fa-check"></i> أنظمة المصادقة وتخزين الملفات المؤمنة Supabase & GitHub</li>
+                        </ul>
+                    </div>
+                    <div class="skill-column english-skills">
+                        <h3><i class="fa-solid fa-language"></i> التدريب اللغوي (English Training)</h3>
+                        <ul>
+                            <li><i class="fa-solid fa-check"></i> التأسيس الصوتي السليم ومخارج الحروف (Phonics)</li>
+                            <li><i class="fa-solid fa-check"></i> كسر حاجز الخوف وتطوير الطلاقة في التحدث (Fluency)</li>
+                            <li><i class="fa-solid fa-check"></i> الإنجليزية المخصصة لإدارة الأعمال والمقابلات (Business English)</li>
+                            <li><i class="fa-solid fa-check"></i> التفكير المباشر باللغة دون الحاجة للترجمة العقلية الداخلية</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 🔢 السكشن 5: إحصائيات وعداد إمبراطورية ميلانو الحية -->
+            <div class="about-grid stats-grid-section" style="margin-bottom: 25px;">
+                <div class="card stat-card animated-card">
+                    <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+                    <h3>+500 طالب</h3>
+                    <p>تم تأهيلهم واجتيازهم المسارات بنجاح وتفوق</p>
+                </div>
+                <div class="card stat-card animated-card">
+                    <div class="stat-icon" style="color:#0284c7;"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>+50 مشروع</h3>
+                    <p>مشروع حقيقي متكامل تم بناؤه بأيدي طلابنا لايف</p>
+                </div>
+                <div class="card stat-card animated-card">
+                    <div class="stat-icon" style="color:#f59e0b;"><i class="fa-solid fa-clock"></i></div>
+                    <h3>100% تطبيقي</h3>
+                    <p>مناهج خالية من الحشو، تعتمد بالكامل على الإنتاج الفعلي</p>
+                </div>
+            </div>
+
+            <!-- 💎 السكشن 6: مميزات الدراسة معنا والأدوات الحصرية -->
+            <div class="card features-card">
+                <h2><i class="fa-solid fa-gem"></i> البيئة التعليمية الحصرية داخل ميلانو</h2>
+                <p class="subtitle">نحن لا نلقن المناهج، بل نبني عقولاً منتجة</p>
+                <div class="about-grid" style="margin-top: 20px;">
+                    <div class="feature-item">
+                        <h4><i class="fa-solid fa-gauge-high"></i> دوائر التحليل الفوري</h4>
+                        <p>بمجرد تسجيلك، يقوم نظام الأكاديمية بفحص مستواك وخلفيتك العلمية رسومياً لتوجيهك للمسار الصحيح.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4><i class="fa-solid fa-stopwatch"></i> التحديات الزمنية المؤطرة</h4>
+                        <p>مسابقات دورية (يومية، أسبوعية، وشهرية) بـ عداد تنازلي حاد، ترفع من الأدرينالين وتكرم الفائزين بشهادات رسمية.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4><i class="fa-solid fa-paper-plane"></i> منصة تصحيح الحلول</h4>
+                        <p>يرفع الطالب كوده أو حله اللغوي، ليستقبل تقييماً تفصيلياً ودرجات مباشرة من المهندس عيسى شخصياً.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4><i class="fa-solid fa-user-shield"></i> لوحات الإدارة المؤمنة</h4>
+                        <p>نظام سحابي خاص بالمدير لرفع الملفات، الفيديوهات، والكتب، مع صلاحيات الحذف الشاملة للحفاظ على جودة المنصة.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 🗺️ السكشن 7: المسارات التدريبية الكبرى للأكاديمية -->
+            <div class="card pathways-card">
+                <h2><i class="fa-solid fa-route"></i> اختر بوابتك التعليمية الآن وانطلق</h2>
+                <p class="subtitle">انقر على المسار للدخول فوراً لبوابتك التفاعلية</p>
+                <div class="about-grid" style="margin-top: 20px;">
+                    <div class="path-box path-eng" onclick="document.querySelector('[data-target=\'english-section\']').click()">
+                        <h3>📘 مسار اللغة الإنجليزية الاحترافية</h3>
+                        <p>انتقل من الصفر تماماً إلى إتقان اللكنة، فهم القواعد العميقة، والتحدث بطلاقة في المقابلات الوظيفية الدولية.</p>
+                        <span class="path-link-btn">ابدأ الفحص والتسجيل الآن <i class="fa-solid fa-arrow-left"></i></span>
+                    </div>
+                    <div class="path-box path-prog" onclick="document.querySelector('[data-target=\'programming-section\']').click()">
+                        <h3>💻 مسار علوم الحاسب وتطوير الويب</h3>
+                        <p>تعلم منطق البرمجة، ابدأ في كتابة الشفرات، وابنِ لوحات تحكم ومواقع حية متكاملة تؤهلك لاقتحام سوق العمل الحر.</p>
+                        <span class="path-link-btn">ابدأ فحص المنطق والتسجيل الآن <i class="fa-solid fa-arrow-left"></i></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 💬 السكشن 8: نافذة آراء وتقييمات أولياء الأمور الحية -->
+            <div class="card live-testimonials-home">
+                <h2><i class="fa-solid fa-comments"></i> صدى النجاح: آراء حية من أولياء الأمور</h2>
+                <p class="subtitle">مقتطفات مباشرة من مجتمعنا التعليمي الموثوق</p>
+                <div id="homeReviewsObserver" class="about-grid" style="margin-top: 20px;">
+                    <!-- هنا هتنزل الآراء الحية تلقائياً لإعطاء فخامة للموقع -->
+                </div>
+                <div style="text-align: center; margin-top: 20px;">
+                    <button class="btn" style="padding:8px 20px; font-size:13px; background:#475569;" onclick="document.querySelector('[data-target=\'parents-section\']').click()">إضافة تقييم جديد للشركة</button>
+                </div>
+            </div>
+            
+        </section>
+
+        <!-- 🇬🇧 [قسم 2: قسم اللغة الإنجليزية المستقل] -->
+        <section id="english-section" class="page-section hidden">
+            <div class="card">
+                <div class="section-header">
+                    <h2>📘 بوابة كورس اللغة الإنجليزية</h2>
+                    <button class="btn-lock admin-trigger" data-type="english">إدارة القسم 🔒</button>
+                </div>
+
+                <div class="admin-upload-panel hidden" id="admin-upload-english">
+                    <h3>📤 رفع محتوى جديد (خاص بالمهندس)</h3>
+                    <input type="text" id="engTitle" placeholder="عنوان المحاضرة (مثال: محاضرة قواعد الأزمنة)">
+                    <input type="text" id="engPdf" placeholder="رابط ملف الـ PDF الخاص بالمحاضرة">
+                    <input type="text" id="engImg" placeholder="رابط صورة غلاف المحاضرة">
+                    <input type="text" id="engVideo" placeholder="رابط فيديو الشرح (يوتيوب أو جوجل درايف)">
+                    <button class="btn btn-save" id="saveEnglishBtn">نشر المحتوى وقفل اللوحة أوتوماتيكياً 💾</button>
+                </div>
+
+                <div class="about-grid">
+                    <div class="card" style="margin:0; border: 1px dashed var(--mint-green);">
+                        <h3>📝 استمارة حجز كورس الإنجليزي</h3>
+                        <form id="regEnglishForm" style="margin-top:15px;">
+                            <input type="text" id="engStuName" placeholder="الاسم الثلاثي للطالب" required style="margin-bottom:10px;">
+                            <input type="text" id="engStuCollege" placeholder="الكلية أو المدرسة" required style="margin-bottom:10px;">
+                            <select id="engStuLevel" required style="margin-bottom:15px;">
+                                <option value="" disabled selected>حدد مستواك الحالي</option>
+                                <option value="A1">مبتدئ (A1)</option>
+                                <option value="A2">تحت المتوسط (A2)</option>
+                                <option value="B1">متوسط (B1)</option>
+                            </select>
+                            <button type="submit" class="btn btn-block">تسجيل وتفعيل دايرة التحليل 🚀</button>
+                        </form>
+                        
+                        <div id="engAnalysisBox" class="hidden" style="margin-top:20px; text-align:center;">
+                            <div class="circle-progress" id="engCircle"><span id="engPercent">0%</span></div>
+                            <p class="analysis-text" id="engAnalysisText">جاري فحص النطق والبيانات...</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3>📚 المحاضرات المتاحة لايف:</h3>
+                        <div id="englishContentGrid" style="margin-top:15px;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 💻 [قسم 3: قسم البرمجيات المستقل] -->
+        <section id="programming-section" class="page-section hidden">
+            <div class="card">
+                <div class="section-header">
+                    <h2>💻 مختبر البرمجيات وتطوير الأنظمة</h2>
+                    <button class="btn-lock admin-trigger" data-type="programming">إدارة القسم 🔒</button>
+                </div>
+
+                <div class="admin-upload-panel hidden" id="admin-upload-programming">
+                    <h3>📤 رفع درس برمجة جديد (خاص بالمهندس)</h3>
+                    <input type="text" id="progTitle" placeholder="عنوان درس البرمجة">
+                    <input type="text" id="progPdf" placeholder="رابط كتاب أو ملخص الـ PDF">
+                    <input type="text" id="progImg" placeholder="رابط الصورة التوضيحية للشفرة">
+                    <input type="text" id="progVideo" placeholder="رابط فيديو التطبيق العملي">
+                    <button class="btn btn-save" id="saveProgBtn">نشر الدرس وقفل اللوحة أوتوماتيكياً 💾</button>
+                </div>
+
+                <div class="about-grid">
+                    <div class="card" style="margin:0; border: 1px dashed var(--text-dark);">
+                        <h3>📝 استمارة حجز كورس البرمجيات</h3>
+                        <form id="regProgForm" style="margin-top:15px;">
+                            <input type="text" id="progStuName" placeholder="الاسم الثلاثي لطالب البرمجة" required style="margin-bottom:10px;">
+                            <input type="text" id="progStuCollege" placeholder="الكلية / التخصص الأكاديمي" required style="margin-bottom:10px;">
+                            <select id="progStuLevel" required style="margin-bottom:15px;">
+                                <option value="" disabled selected>خلفيتك البرمجية</option>
+                                <option value="zero">مبتدئ من الصفر تماماً</option>
+                                <option value="basic">أعرف أساسيات بسيطة</option>
+                            </select>
+                            <button type="submit" class="btn btn-block" style="background:var(--text-dark);">تسجيل وبدء فحص المنطق 🚀</button>
+                        </form>
+                        
+                        <div id="progAnalysisBox" class="hidden" style="margin-top:20px; text-align:center;">
+                            <div class="circle-progress" id="progCircle" style="background: conic-gradient(var(--text-dark) 0deg, var(--border-color) 0deg);"><span id="progPercent">0%</span></div>
+                            <p class="analysis-text" id="progAnalysisText" style="color:var(--text-dark)">جاري تحليل المنطق والـ Syntax...</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3>📚 الدروس ومشاريع الكود:</h3>
+                        <div id="programmingContentGrid" style="margin-top:15px;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 📝 [قسم 4: قسم الواجبات والتصحيح] -->
+        <section id="homework-section" class="page-section hidden">
+            <div class="card">
+                <div class="section-header">
+                    <h2>📝 منصة الواجبات والتقييمات الحية</h2>
+                    <button class="btn-lock admin-trigger" data-type="homework">إدارة القسم 🔒</button>
+                </div>
+
+                <div class="admin-upload-panel hidden" id="admin-upload-homework">
+                    <h3>📤 رفع واجب أو مشروع جديد</h3>
+                    <select id="homeworkDept">
+                        <option value="english">واجب قسم الإنجليزي 📘</option>
+                        <option value="programming">واجب قسم البرمجة 💻</option>
+                    </select>
+                    <input type="text" id="homeworkTitle" placeholder="عنوان الواجب">
+                    <textarea id="homeworkTaskDesc" rows="3" placeholder="اكتب تفاصيل ومطلوب الواجب هنا بالكامل..."></textarea>
+                    <button class="btn btn-save" id="saveHomeworkBtn">نشر الواجب وقفل اللوحة 📤</button>
+                </div>
+
+                <div class="about-grid" style="margin-top:20px;">
+                    <div>
+                        <h3>📌 الواجبات الحالية المطلوبة:</h3>
+                        <div id="activeHomeworksDisplay"></div>
+                    </div>
+                    <div>
+                        <h3>📊 تقييمات المهندس لسرعتك وحلولك:</h3>
+                        <div id="studentGradesDisplay">
+                            <p class="empty-state">لم يتم إرسال تقييمات جديدة بعد.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 🏆 [قسم 5: قسم التحديات بالوقت وإعلان الفائز] -->
+        <section id="challenges-section" class="page-section hidden">
+            <div class="card">
+                <div class="section-header">
+                    <h2>🏆 منصة التحديات الكبرى (يومي / أسبوعي / شهري)</h2>
+                    <button class="btn-lock admin-trigger" data-type="challenge">إدارة القسم 🔒</button>
+                </div>
+
+                <div class="admin-upload-panel hidden" id="admin-upload-challenge">
+                    <h3>📤 إطلاق تحدي مؤقت أو إعلان بطل التحدي</h3>
+                    <div class="form-grid">
+                        <select id="challengeDeptSelect">
+                            <option value="english">تحدي قسم الإنجليزي</option>
+                            <option value="programming">تحدي قسم البرمجة</option>
+                        </select>
+                        <select id="challengePeriodSelect">
+                            <option value="daily">تحدي يومي</option>
+                            <option value="weekly">تحدي أسبوعي</option>
+                            <option value="monthly">تحدي شهري</option>
+                        </select>
+                    </div>
+                    <input type="text" id="challengeQuestionInput" placeholder="اكتب سؤال المسابقة هنا...">
+                    <button class="btn btn-save" id="launchChallengeBtn" style="margin-bottom:15px;">إطلاق المسابقة وبدء العداد (10 دقائق) ⏱️</button>
+                    
+                    <hr style="border-color:#ddd; margin:10px 0;">
+                    <h4>👑 سكشن تكريم وإعلان الفائز الأخير بالمسابقة:</h4>
+                    <input type="text" id="winnerNameInput" placeholder="اسم الطالب الفائز المحترف">
+                    <input type="text" id="winnerImgInput" placeholder="رابط صورة الطالب الفائز">
+                    <input type="text" id="winnerCertificateInput" placeholder="رابط شهادة التقدير المعتمدة">
+                    <button class="btn" id="announceWinnerBtn" style="background:#f59e0b;">تتويج الفائز ونشر الشهادة فوراً 🥇</button>
+                </div>
+
+                <div id="podiumWinnerCard" class="card hidden" style="background:linear-gradient(135deg, #fffbeb, #fef3c7); border:2px solid #f59e0b; text-align:center;">
+                    <h2 style="color:#b45309; border:none; padding:0;">👑 بطل التحدي الحالي للأكاديمية 👑</h2>
+                    <div id="winnerAnnounceCelebration" style="margin-top:15px;"></div>
+                </div>
+
+                <div id="activeChallengeBox" class="challenge-active-box hidden" style="margin-top:20px;">
+                    <div class="timer-banner">⏱️ الوقت المتبقي لحل المسابقة: <span id="countdownTimer">10:00</span></div>
+                    <form id="challengeSubmitForm">
+                        <input type="text" id="challengeStudentName" placeholder="اكتب اسمك لتسجيل التحدي باسمك" required style="margin-bottom:10px;">
+                        <h3 id="currentQuestionDisplay" style="margin:15px 0;">السؤال: </h3>
+                        <textarea id="challengeStudentAnswer" rows="4" placeholder="اكتب إجابتك أو كودك هنا بدقة كاملة..." required style="margin-bottom:10px;"></textarea>
+                        <button type="submit" class="btn" id="submitChallengeBtn">إرسال الإجابة الفورية للمهندس</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- 👨‍👩‍👦 [قسم 6: بوابه أولياء الأمور والآراء] -->
+        <section id="parents-section" class="page-section hidden">
+            <div class="card">
+                <h2>👨‍👩‍👦 بوابة آراء وتقييمات أولياء الأمور</h2>
+                <form id="parentForm" class="parent-form" style="margin-top:20px;">
+                    <div class="form-grid">
+                        <input type="text" id="parentName" placeholder="اسم ولي الأمر الكريم" required>
+                        <input type="text" id="childName" placeholder="اسم الطالب (الابن/الابنة)" required>
+                    </div>
+                    <textarea id="parentReview" rows="4" placeholder="ما هو رأيكم وتجربتكم مع خدمات شركة أكاديمية ميلانو؟" required style="margin-top:10px;"></textarea>
+                    <button type="submit" class="btn" style="margin-top:15px;">إرسال الرأي والتقييم للشركة 🌟</button>
+                </form>
+
+                <div class="reviews-display" id="reviewsContainer" style="margin-top:30px;"></div>
+            </div>
+        </section>
+
+        <!-- 📍 [قسم 7: من نحن والـ GPS والشهادات الدولية] -->
+        <section id="about-section" class="page-section hidden">
+            <div class="card about-card">
+                <h2>📍 عن مؤسس الأكاديمية ورؤيتنا المستقبلية</h2>
+                <div class="about-grid" style="margin-top:20px;">
+                    <div class="about-info">
+                        <h3>المهندس عيسى أحمد</h3>
+                        <p>نعمل في شركة ميلانو على بناء بيئة برمجية ولغوية ذكية، تهدف لتأهيل الكوادر الشابة لاقتحام أسواق العمل الدولية والمحلية وبثقة مطلقة.</p>
+                        <h4>🌍 المقر والـ GPS الجغرافي للشركة:</h4>
+                        <p style="color:var(--text-muted); font-weight:700;">محافظة الشرقية - مركز فاقوس - مدينة الصالحية القديمة</p>
+                    </div>
+                    <div class="about-map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13744.475685786483!2d31.8845112!3d30.6165213!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f81cf2673d32cb%3A0x64fc1df26503b41c!2z2KfZhNi12KfZhNit2YrYp9iqINmG2YHZg9iz!5e0!3m2!1sar!2seg!4v1700000000000!5m2!1sar!2seg" width="100%" height="230" style="border:0; border-radius:12px;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 🌐 9️⃣ الفوتر الأسطوري والتعريفي الشامل للأكاديمية -->
+    <footer class="milano-corporate-footer">
+        <div class="footer-top-grid">
+            
+            <!-- العمود 1: نبذة عن الشركة واللوجو -->
+            <div class="footer-column company-brief">
+                <div class="footer-logo">MILANO <span>ACADEMY</span></div>
+                <p class="footer-desc-text">شركة تعليمية تكنولوجية رائدة متخصصة في تأسيس واحتراف تكنولوجيا المعلومات، لغات البرمجة الحديثة، وعلوم اللغة الإنجليزية للأفراد والشركات، تحت إشراف وإدارة المهندس عيسى أحمد.</p>
+            </div>
+
+            <!-- العمود 2: روابط سريعة سهلة التنقل -->
+            <div class="footer-column quick-links-footer">
+                <h3>روابط المنصة</h3>
+                <ul>
+                    <li><a href="#" onclick="document.querySelector('[data-target=\'home-section\']').click()">الصفحة الرئيسية</a></li>
+                    <li><a href="#" onclick="document.querySelector('[data-target=\'english-section\']').click()">كورس الإنجليزية</a></li>
+                    <li><a href="#" onclick="document.querySelector('[data-target=\'programming-section\']').click()">مختبر البرمجيات</a></li>
+                    <li><a href="#" onclick="document.querySelector('[data-target=\'homework-section\']').click()">بوابة الواجبات</a></li>
+                    <li><a href="#" onclick="document.querySelector('[data-target=\'challenges-section\']').click()">ساحة التحديات</a></li>
+                </ul>
+            </div>
+
+            <!-- العمود 3: تواصل معنا والحسابات الرسمية بالـ Icons -->
+            <div class="footer-column corporate-contact">
+                <h3>قنوات التواصل الرسمية</h3>
+                <p class="contact-phone"><i class="fa-solid fa-phone"></i> 01029684307</p>
+                <div class="social-icons-box">
+                    <a href="https://www.tiktok.com/@essaelshaier8?_r=1&_t=ZS-97IN4ONfQnP" target="_blank" class="social-icon tiktok-ic" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://www.instagram.com/e_maldini?igsh=ZWNtdTBrYmU4eWo1" target="_blank" class="social-icon instagram-ic" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/share/1cPy5c2Mkd/" target="_blank" class="social-icon facebook-ic" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://chat.whatsapp.com/KnPFRH9ndUC8M0ojufFqrp" target="_blank" class="social-icon whatsapp-ic" title="WhatsApp Group"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <hr class="footer-divider">
+
+        <!-- 🔒 لوحة التحكم الشاملة المدفونة بالأسفل -->
+        <div class="master-admin-footer-box">
+            <div class="card admin-gate" id="adminGateBox">
+                <h3>🔐 لوحة الإدارة الرئيسية والأم للشركة</h3>
+                <p style="color:#94a3b8; font-size:14px; margin-bottom: 10px;">مخصصة للمدير العام عيسى للتحكم الشامل ومتابعة حلول الطلاب</p>
+                <div class="pin-inline">
+                    <input type="password" id="masterPinInput" placeholder="أدخل كود الإدارة السري الشامل...">
+                    <button class="btn" id="openMasterAdminBtn">فتح السيطرة 🔓</button>
+                </div>
+            </div>
+
+            <div id="masterAdminDashboardPanel" class="card admin-full-panel hidden" style="color:var(--text-dark); text-align: right;">
+                <h2>📊 لوحة المدير العام الحية (إدارة إمبراطورية ميلانو)</h2>
+                <hr style="margin:15px 0; border-color:var(--border-color);">
+                
+                <div class="about-grid">
+                    <div>
+                        <h3 style="color:#0284c7; margin-bottom:10px;">👥 طلاب كورس الإنجليزي:</h3>
+                        <div id="adminEnglishStudentsList"><p class="empty-state">جاري جلب القائمة السحابية...</p></div>
+                    </div>
+                    <div>
+                        <h3 style="color:var(--mint-green); margin-bottom:10px;">👥 طلاب كورس البرمجة:</h3>
+                        <div id="adminProgStudentsList"><p class="empty-state">جاري جلب القائمة السحابية...</p></div>
+                    </div>
+                </div>
+
+                <hr style="margin:20px 0; border-color:var(--border-color);">
+                <h3>📥 حلول واجابات الطلاب المرفوعة للتصحيح:</h3>
+                <div id="adminSubmittedHomeworksList" style="margin-top:15px;">
+                    <p class="empty-state">لا توجد إجابات مرفوعة حالياً.</p>
+                </div>
+            </div>
+        </div>
+       
+<button id="scrollToTopBtn" class="btn" style="position:fixed; bottom:30px; left:30px; z-index:99; border-radius:50%; width:45px; height:45px; padding:0; display:none;"><i class="fa-solid fa-arrow-up"></i></button>
+        <div class="footer-bottom-copyright">
+        
+            <p>&copy; 2026 جميع الحقوق محفوظة لـ <span>شركة أكاديمية ميلانو</span> | تم التطوير بكل فخر بواسطة المهندس عيسى.</p>
+        </div>
+    </footer>
+
+    <!-- ربط ملف السحر -->
+    <script type="module" src="app.js"></script>
+</body>
+</html>
